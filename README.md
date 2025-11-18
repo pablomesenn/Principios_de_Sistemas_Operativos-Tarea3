@@ -125,6 +125,12 @@ PRINT
 
 ---
 
+## Video de documentación en YouTube: 
+
+Link: https://youtu.be/accktVg0jnI
+
+---
+
 ## 🧾 Créditos
 
 Proyecto elaborado por **[Pablo Mesén Alvarado, Luis Urbina Salazar]**
