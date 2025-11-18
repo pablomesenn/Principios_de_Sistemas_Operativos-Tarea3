@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "../include/functions.h"
+#include "../include/includes.h"
 
 int main(int argc, char *argv[]) {
     if (argc < 3) {

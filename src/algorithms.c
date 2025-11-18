@@ -1,4 +1,4 @@
-#include "../include/functions.h"
+#include "../include/includes.h"
 
 int first_fit(int tamano) {
     for (int i = 0; i < total_bloques; i++) {

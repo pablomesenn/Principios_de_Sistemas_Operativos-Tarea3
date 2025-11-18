@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-#include "../include/functions.h"
+#include "../include/includes.h"
 
 char *memoria = NULL;
 Bloque bloques[MAX_VARS];
